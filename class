@@ -1,0 +1,36 @@
+class student:
+    name= input("Enter your name: ")
+    age = 12
+    school_class= 10
+    class_teacher= "Bob"
+    
+    def show_details(self):
+        print("\n\nThe student details are as follows: ")
+        print("Name: ", self.name)
+        print("Age: ", self.age)
+        print("School class: ", self.school_class)
+        print("Class teacher: ", self.class_teacher)
+    
+    def change_details(self):
+        print("\nPlease update the name of the student")
+        self.name=input()
+        print("\nPlease update the age of the student")
+        self.age=int(input())
+        print("The details have been updated")
+
+
+print("Class Teacher: ", student.class_teacher)
+print("Class: ", student.school_class)
+
+# creating an object
+student1=student()
+student1.show_details()
+
+student2=student()
+student2.show_details()
+
+# calling matter to change details
+print("Change student details:")
+student1.change_details()
+print()
+student1.show_details()
